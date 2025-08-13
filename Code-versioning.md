@@ -16,5 +16,5 @@ Here is the list of things that have to be specified for any model:
 * _heat model (optional)_
 * simulation settings: transient/steady, duration
 * numerical settings: timestepping, etc.
-* derived quantities
+* _derived quantities (optional)_
 * outputs

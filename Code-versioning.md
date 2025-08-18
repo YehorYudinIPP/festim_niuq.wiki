@@ -12,9 +12,20 @@ Here is the list of things that have to be specified for any model:
 * geometry
 * materials
 * boundary conditions
+* _initial conditions (optional: zero Ic by default)_
 * source terms
 * _heat model (optional)_
 * simulation settings: transient/steady, duration
 * numerical settings: timestepping, etc.
 * _derived quantities (optional)_
 * outputs
+
+***
+
+A list of things that could go wrong:
+
+* silent parsing errors: wrong names / dict structure / data types / pathes
+* things initialised to zero versions
+* things are initialised but not set up in the model
+* wrong/incompatible paramters' values
+* old function signatures used

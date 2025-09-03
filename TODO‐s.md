@@ -16,12 +16,23 @@ List of things to implement, simulate, or at least try, as of:..
 
     FESTIM model
 
-        * Implement setup (and run) for FESTIM 2.0 version
+        * ✓(03/09/2025) Implement setup (and run) for FESTIM 2.0 version
 
-        * Add more physically advanced BC, according to the current FESTIM functionality
+        * ✓(03/09/2025) Add more physically advanced BC, according to the current FESTIM functionality
 
         * Simulate, scan, record, and compare/benchmark the effect of different BCs on gas transport
 
         * Implement and record diagnostics for quantities related to tritium release:
 
             concentration flux across surface, total amount of gas released, relation to inventory/retention/redeposition/trapped gas
+    
+    Environment (03/09/2025):
+
+        * Run `FESTIM 2.0` model in a Python-`venv` environment with `EasyVVUQ` `QCG-PJ` resource pool management:
+    
+            Resolve `scifem` versioning issues during `pip`-installation of `FESTIM 2.0` 
+
+
+
+
+

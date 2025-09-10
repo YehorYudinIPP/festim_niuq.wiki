@@ -15,7 +15,7 @@ The solver solves the nonlinear system of equations $F(x) = 0$   _(1)_ that desc
 
 $$x_{k+1} = x_{k} - J(x_{k})^{-1} F(x_{k})$$   _(2)_
 
-by solving the linear system for the Jacobian $J(x_{k})=-F(x_{k})$   _(3)_ using PETSC [SNES](https://petsc.org/release/manual/snes/):
+by solving the linear system for the Jacobian $J(x_{k}) \Delta x_{k} = -F(x_{k})$   _(3)_ using PETSC [SNES](https://petsc.org/release/manual/snes/):
 
 $$J(x_{k}) \Delta x_{k} = - F (x_{k})$$   _(4)_
 

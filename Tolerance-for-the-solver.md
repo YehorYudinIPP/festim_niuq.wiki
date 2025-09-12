@@ -33,3 +33,10 @@ Here are some possible "rules of thumb" to set up values for the choice of absol
 * The absolute tolerance can be chosen with respect to what absolute error in the field $x$ for which we solve the problem _(1)_ we can tolerate. For that, one should know the order of magnitude of the quantities in the final solution, which could be judged upon using initial and boundary conditions, but is not necessary according to them.
 
 * The relative tolerance can be chosen in terms of error as a fraction of the initial value $x_{0}$ of the problem _(1)_. This can be done without knowledge of the magnitude of the resolved field. However, both tolerances have to be specified for PETSC solver.
+
+
+## Cases
+
+Here is a list of solver tolerance setting cases based on practice
+
+1. Tritium transport with volumetric source: solver converged for an absolute tolerance of ~9 orders lower than the magnitude of concentrations 

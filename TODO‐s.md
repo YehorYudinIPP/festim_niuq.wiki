@@ -6,11 +6,15 @@ List of things to implement, simulate, or at least try, as of:..
 
 UQ
 
-* Visualisation of higher order Sobol indices, as a function of: radius
+* ✓(09/10/2025) Visualisation of higher order Sobol indices, as a function of: radius 
+     
+     _Comment (09/10/2025) Format the labels_
 
 Utilities
 
-* Scanning for arbitrary parameters
+* ✓(09/10/2025) Scanning for arbitrary parameters 
+   
+     _Comment (09/10/2025) Mind the convergence of individual runs; visualise integreal Sobol indices or selected scalar QoIs_
 
 * Scan of heat transport model for h_coeff
 
